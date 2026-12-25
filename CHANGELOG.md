@@ -2,6 +2,15 @@
 
 Versions are tracked for the Android app only. The web, standalone HTML and server builds stay at 1.1.
 
+## 2.3 (25 Dec 2026)
+- Mistério no longer repeats sentences. The spaced repetition, the review sentences and the review-only sessions are gone.
+- Wrong answers in Mistério are not tracked. You can try again or skip on the spot; after that the sentence doesn't come back.
+- Each story day is a fixed set of 10 sentences (it was 6 plus reviews). Any finished day can be practised again, as often as you like.
+- 280 new sentences, with more about the places, the mood and the people.
+- The first 5 story days are open right away, and up to 5 unplayed days are saved (it was 3).
+- Mistério progress is reset once and starts from day 1. Words and museum are kept.
+- Clearer message when the update page can't be reached.
+
 ## 2.2 (20 Dec 2026)
 - The app checks GitHub for new versions. When one is out, a "Nova versão" sign appears at the top; tap it to download and install. Progress is kept.
 - "Procurar atualizações" button in the in-app update list.
