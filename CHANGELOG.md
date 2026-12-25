@@ -2,6 +2,9 @@
 
 Versions are tracked for the Android app only. The web, standalone HTML and server builds stay at 1.1.
 
+## 2.3.1 (25 Dec 2026)
+- Shorter explanation at the start of Mistério.
+
 ## 2.3 (25 Dec 2026)
 - Mistério no longer repeats sentences. The spaced repetition, the review sentences and the review-only sessions are gone.
 - Wrong answers in Mistério are not tracked. You can try again or skip on the spot; after that the sentence doesn't come back.
