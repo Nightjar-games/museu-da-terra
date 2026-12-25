@@ -2,6 +2,9 @@
 
 Versions are tracked for the Android app only. The web, standalone HTML and server builds stay at 1.1.
 
+## 2.3.2 (25 Dec 2026)
+- New introduction to Mistério.
+
 ## 2.3.1 (25 Dec 2026)
 - Shorter explanation at the start of Mistério.
 
