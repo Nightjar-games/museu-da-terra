@@ -2,6 +2,9 @@
 
 Versions are tracked for the Android app only. The web, standalone HTML and server builds stay at 1.1.
 
+## 2.3.4 (26 Dec 2026)
+- Mistério: "Em partes" replaces "Mais devagar". It breaks a hard sentence into short parts. Practise each part, then try the whole sentence again.
+
 ## 2.3.3 (25 Dec 2026)
 - Final wording of the Mistério introduction.
 
