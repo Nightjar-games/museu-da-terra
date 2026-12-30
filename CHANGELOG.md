@@ -2,6 +2,12 @@
 
 Versions are tracked for the Android app only. The web, standalone HTML and server builds stay at 1.1.
 
+## 2.4 (in progress)
+- New mode, Traduzilo: an alien translation machine fed with word blocks, unlocked after 70 words, with a Galeria de Glitches (see translation-mode-spec.md).
+
+## 2.3.6 (30 Dec 2026)
+- Fixed: 15 word questions gave the answer away in the English prompt, for example "certainty (ter a certeza = be sure)". The Portuguese usage hints (ter a certeza, gostar de, sentar-se…) now show as a tip after you answer.
+
 ## 2.3.5 (26 Dec 2026)
 - Mistério: "Mais devagar" is back, next to "Em partes". It also works for single parts.
 
